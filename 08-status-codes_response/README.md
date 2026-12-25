@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 08** (`08-status-codes_response`)
+
+---
+
 # FastAPI – Status Codes, Custom Responses, and Error Handling
 
 ## 1. Overview
@@ -366,3 +371,13 @@ Both serve different purposes.
 - Swagger UI testing
 
 **Conclusion:** HTTP status codes, custom responses, and error handling are essential for building reliable APIs. They help communicate successful operations clearly and handle errors in a consistent manner.
+
+---
+
+### Run This Module
+```bash
+cd 08-status-codes_response
+uvicorn main:app --reload
+```
+
+[← Previous (07)](../07-response_models/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (09) →](../09-exception-handling_global-error-handle/README.md)

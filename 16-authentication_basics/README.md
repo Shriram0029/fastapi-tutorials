@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 16** (`16-authentication_basics`)
+
+---
+
 # Authentication Basics – JWT and Token-Based Authentication
 
 ## 1. Introduction to Authentication
@@ -1171,3 +1176,13 @@ Session-based authentication generally stores session information on the server 
 - An invalid or expired token is rejected.
 
 **Final Understanding:** The implementation demonstrates JWT-based authentication in FastAPI. A user first logs in with valid credentials, receives a signed JWT, and then sends that token in the request header to access protected endpoints. FastAPI verifies the token through dependency injection before allowing access to secure data.
+
+---
+
+### Run This Module
+```bash
+cd 16-authentication_basics
+uvicorn main:app --reload
+```
+
+[← Previous (15)](../15-async_await_programming/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (17) →](../17-Oauth_JWT/README.md)

@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 06** (`06-path_query_body_mix`)
+
+---
+
 # FastAPI – Path Parameters, Query Parameters, and Request Body
 
 ## 1. Overview
@@ -308,3 +313,13 @@ These limitations are useful learning points for improving the API later.
 - A single endpoint can combine path parameters, query parameters, and a request body.
 
 **Concepts covered:** CRUD fundamentals, Pydantic models, path parameters, query parameters, request bodies, and FastAPI endpoint handling.
+
+---
+
+### Run This Module
+```bash
+cd 06-path_query_body_mix
+uvicorn main:app --reload
+```
+
+[← Previous (05)](../05-crud_operations/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (07) →](../07-response_models/README.md)

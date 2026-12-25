@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 14** (`14-crud_in_database`)
+
+---
+
 # CRUD Operations with FastAPI and SQLAlchemy
 
 ## Introduction to CRUD
@@ -1313,3 +1318,13 @@ FastAPI exposes API endpoints, receives client requests, validates parameters, i
 - `db.close()` releases the session after request processing.
 
 **Final Understanding:** The complete Todo application demonstrates how FastAPI and SQLAlchemy work together to perform all four database operations. FastAPI handles incoming HTTP requests, SQLAlchemy manages database interactions, and SQLite stores the actual records.
+
+---
+
+### Run This Module
+```bash
+cd 14-crud_in_database
+uvicorn main:app --reload
+```
+
+[← Previous (13)](../13-sqlalchemy/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (15) →](../15-async_await_programming/README.md)

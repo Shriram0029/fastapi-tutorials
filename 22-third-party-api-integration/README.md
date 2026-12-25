@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 22** (`22-third-party-api-integration`)
+
+---
+
 # Third-Party API Integration Using FastAPI
 
 ## 1. Introduction
@@ -773,3 +778,13 @@ We covered:
 - Testing integrated endpoints using Swagger UI.
 
 Third-party API integration allows backend applications to reuse services and data provided by external systems instead of implementing every functionality independently.
+
+---
+
+### Run This Module
+```bash
+cd 22-third-party-api-integration
+uvicorn main:app --reload
+```
+
+[← Previous (21)](../21-testing_pytest/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; End of Curriculum

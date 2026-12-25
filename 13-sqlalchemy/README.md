@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 13** (`13-sqlalchemy`)
+
+---
+
 # Database Integration with FastAPI (SQLAlchemy)
 
 ## 1. What is SQLAlchemy?
@@ -917,3 +922,13 @@ No. It receives a database session through dependency injection but does not use
 - SQLite stores the data, while SQLAlchemy provides the interface to interact with it.
 
 **Note:** This implementation covers SQLAlchemy installation, database configuration, model creation, table creation, and database session dependency injection. Actual CRUD operations using SQLAlchemy sessions will be covered separately.
+
+---
+
+### Run This Module
+```bash
+cd 13-sqlalchemy
+uvicorn main:app --reload
+```
+
+[← Previous (12)](../12-sqlite_and_sqlalchemy/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (14) →](../14-crud_in_database/README.md)

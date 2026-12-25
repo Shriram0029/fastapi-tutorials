@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 03** (`03-request_body`)
+
+---
+
 # FastAPI – Request Body and Pydantic Models
 
 ## 1. Overview
@@ -156,3 +161,13 @@ http://127.0.0.1:8000/docs
 - Invalid request data produces a validation error.
 
 **Next topic:** Explore default values, optional fields, and Pydantic field validation.
+
+---
+
+### Run This Module
+```bash
+cd 03-request_body
+uvicorn main:app --reload
+```
+
+[← Previous (02)](../02-query_parameters/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (04) →](../04-pydantic_models/README.md)

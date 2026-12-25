@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 09** (`09-exception-handling_global-error-handle`)
+
+---
+
 # FastAPI – Exception Handling
 
 ## 1. Overview
@@ -426,3 +431,13 @@ The active code in this tutorial uses the global exception handler. The earlier 
 - HTTP 404 error handling
 
 **Conclusion:** Exception handling helps FastAPI applications manage errors in a structured and predictable way. HTTPException handles standard HTTP errors, custom exceptions represent application-specific failures, and global exception handlers provide centralized control over how those failures are returned to clients.
+
+---
+
+### Run This Module
+```bash
+cd 09-exception-handling_global-error-handle
+uvicorn main:app --reload
+```
+
+[← Previous (08)](../08-status-codes_response/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (10) →](../10-dependency_injection/README.md)

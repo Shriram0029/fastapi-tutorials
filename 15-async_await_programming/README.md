@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 15** (`15-async_await_programming`)
+
+---
+
 # Async Programming in FastAPI
 
 ## 1. Introduction to Asynchronous Programming
@@ -749,3 +754,13 @@ No. The database library must support asynchronous operations. Using a synchrono
 - Blocking operations should be avoided inside asynchronous endpoints whenever possible.
 
 **Final Understanding:** Asynchronous programming helps FastAPI applications handle multiple I/O-bound requests efficiently. The main idea is that when one request is waiting for an operation to complete, the event loop can allow other requests to make progress instead of remaining blocked.
+
+---
+
+### Run This Module
+```bash
+cd 15-async_await_programming
+uvicorn main:app --reload
+```
+
+[← Previous (14)](../14-crud_in_database/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (16) →](../16-authentication_basics/README.md)

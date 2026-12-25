@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 21** (`21-testing_pytest`)
+
+---
+
 # Testing FastAPI APIs Using Pytest
 
 ## 1. Introduction
@@ -654,3 +659,13 @@ We covered:
 - Running tests automatically through the terminal.
 
 Testing helps developers identify problems early and maintain the reliability of backend applications as they grow.
+
+---
+
+### Run This Module
+```bash
+cd 21-testing_pytest
+uvicorn main:app --reload
+```
+
+[← Previous (20)](../20-env-variables_python-dot-env/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (22) →](../22-third-party-api-integration/README.md)

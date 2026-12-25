@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 04** (`04-pydantic_models`)
+
+---
+
 # FastAPI – Pydantic Basics and Nested Models
 
 ## 1. Overview
@@ -229,3 +234,13 @@ Use the request body corresponding to the active `User` model in `main.py`.
 - Automatic validation errors
 
 **Next topic:** Explore optional fields, default values, and advanced Pydantic field validation.
+
+---
+
+### Run This Module
+```bash
+cd 04-pydantic_models
+uvicorn main:app --reload
+```
+
+[← Previous (03)](../03-request_body/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (05) →](../05-crud_operations/README.md)

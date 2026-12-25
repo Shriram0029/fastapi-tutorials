@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 17** (`17-Oauth_JWT`)
+
+---
+
 # OAuth2 + JWT Authentication in FastAPI
 
 ## 1. Introduction
@@ -1352,3 +1357,13 @@ Catch the appropriate JWT and password-verification exceptions instead of using 
 - The standard Bearer token format is `Authorization: Bearer <token>`.
 
 **Final Understanding:** This implementation combines OAuth2 utilities, JWT, and bcrypt password hashing to build a more complete authentication mechanism in FastAPI. The user first submits credentials through the login endpoint. The application verifies the password hash and generates a JWT. The client then sends that token using the Bearer scheme, and FastAPI validates it before granting access to protected routes.
+
+---
+
+### Run This Module
+```bash
+cd 17-Oauth_JWT
+uvicorn main:app --reload
+```
+
+[← Previous (16)](../16-authentication_basics/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (18) →](../18-file-upload_server-static-files/README.md)
