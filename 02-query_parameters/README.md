@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 02** (`02-query_parameters`)
+
+---
+
 # FastAPI – Query Parameters
 
 ## 1. Overview
@@ -260,3 +265,13 @@ You can also test the endpoint through the interactive Swagger UI at `/docs`.
 - Query parameters are useful for filtering, searching, pagination, and controlling API responses.
 
 **Next topic:** Learn about required and optional query parameters in more detail, including validation rules and constraints.
+
+---
+
+### Run This Module
+```bash
+cd 02-query_parameters
+uvicorn main:app --reload
+```
+
+[← Previous (01)](../01-path_parameters/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (03) →](../03-request_body/README.md)

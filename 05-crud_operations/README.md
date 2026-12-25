@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 05** (`05-crud_operations`)
+
+---
+
 # FastAPI – CRUD Operations
 
 ## 1. Overview
@@ -378,3 +383,13 @@ These can be improved later by adding proper error handling, ID validation, part
 This tutorial demonstrates how to build a basic CRUD API with FastAPI. It combines Pydantic models, HTTP methods, path parameters, request bodies, and Python list operations to manage todo items.
 
 The same CRUD concepts are used in larger applications backed by databases such as SQLite, PostgreSQL, or MySQL.
+
+---
+
+### Run This Module
+```bash
+cd 05-crud_operations
+uvicorn main:app --reload
+```
+
+[← Previous (04)](../04-pydantic_models/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (06) →](../06-path_query_body_mix/README.md)

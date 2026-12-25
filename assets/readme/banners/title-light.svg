@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-labelledby="ft-title ft-desc">
+  <title id="ft-title">FastAPI Tutorials — Modern Python Backend Engineering</title>
+  <desc id="ft-desc">Modular developer documentation banner for FastAPI Tutorials.</desc>
+  <defs>
+    <style>
+      .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 2px; }
+      .h1 { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 38px; font-weight: 700; letter-spacing: -0.6px; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; font-weight: 400; }
+    </style>
+  </defs>
+  <rect width="1200" height="180" rx="12" fill="#FFFFFF" />
+  <rect x="0.5" y="0.5" width="1199" height="179" rx="11.5" fill="none" stroke="rgba(15,23,42,0.12)" />
+  <rect x="0" y="24" width="4" height="132" rx="2" fill="#0D9488" />
+
+  <g transform="translate(56, 0)">
+    <text x="0" y="54" class="tag" fill="#0D9488">PYTHON · FASTAPI · BACKEND ENGINEERING</text>
+    <text x="0" y="102" class="h1" fill="#0F172A">FastAPI Tutorials</text>
+    <text x="0" y="136" class="sub" fill="#475569">22 hands-on modules from path parameters and Pydantic to SQLAlchemy, JWT, and Pytest.</text>
+  </g>
+
+  <!-- Minimal Geometric API Route Motif -->
+  <g transform="translate(960, 42)" fill="none" stroke="#0D9488" stroke-width="2">
+    <rect x="0" y="0" width="184" height="96" rx="10" fill="#F8FAFC" stroke="rgba(15,23,42,0.12)" stroke-width="1" />
+    <path d="M 32 32 L 56 48 L 32 64" stroke="#0D9488" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="68" y1="48" x2="112" y2="48" stroke="#059669" stroke-linecap="round" />
+    <circle cx="132" cy="48" r="10" stroke="#0D9488" />
+    <circle cx="132" cy="48" r="3.5" fill="#059669" stroke="none" />
+  </g>
+</svg>

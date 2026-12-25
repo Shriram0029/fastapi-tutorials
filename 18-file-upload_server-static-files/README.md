@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 18** (`18-file-upload_server-static-files`)
+
+---
+
 # File Upload & Static Files in FastAPI
 
 ## 1. Introduction
@@ -914,3 +919,13 @@ pip install python-multipart
 - File validation, size limits, safe filenames, and access control are important for production applications.
 
 **Final Understanding:** File upload and static file serving are two separate operations. `UploadFile` receives the file from the client, Python file operations save it inside the `uploads` directory, and `StaticFiles` makes the saved file accessible through a URL.
+
+---
+
+### Run This Module
+```bash
+cd 18-file-upload_server-static-files
+uvicorn main:app --reload
+```
+
+[← Previous (17)](../17-Oauth_JWT/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (19) →](../19-cors_error_handling/README.md)

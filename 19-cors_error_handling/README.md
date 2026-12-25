@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 19** (`19-cors_error_handling`)
+
+---
+
 # CORS in FastAPI – Connecting HTML Frontend with FastAPI Backend
 
 ## 1. Introduction
@@ -1093,3 +1098,13 @@ The browser prevents frontend JavaScript from accessing the cross-origin respons
 - CORS is a browser security mechanism, not an authentication system.
 
 **Final Understanding:** In this implementation, the HTML frontend runs on `http://localhost:5500` and the FastAPI backend runs on `http://127.0.0.1:8000`. Since they have different origins, the browser applies CORS restrictions. By configuring `CORSMiddleware` to allow the frontend origin, the frontend can successfully communicate with the FastAPI backend and display its JSON response.
+
+---
+
+### Run This Module
+```bash
+cd 19-cors_error_handling
+uvicorn main:app --reload
+```
+
+[← Previous (18)](../18-file-upload_server-static-files/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (20) →](../20-env-variables_python-dot-env/README.md)

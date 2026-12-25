@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 11** (`11-middleware`)
+
+---
+
 # FastAPI – Middleware
 
 ## 1. Overview
@@ -734,3 +739,13 @@ The middleware executes for HTTP requests even if no explicit root endpoint has 
 - Pre-processing and post-processing
 
 **Conclusion:** Middleware is an important part of FastAPI that allows developers to execute common operations around API request processing. Logging middleware makes it possible to monitor incoming requests and measure how long the application takes to generate responses, helping developers understand and maintain API performance.
+
+---
+
+### Run This Module
+```bash
+cd 11-middleware
+uvicorn main:app --reload
+```
+
+[← Previous (10)](../10-dependency_injection/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (12) →](../12-sqlite_and_sqlalchemy/README.md)

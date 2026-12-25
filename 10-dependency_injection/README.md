@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 10** (`10-dependency_injection`)
+
+---
+
 # FastAPI – Dependency Injection
 
 ## 1. Overview
@@ -467,3 +472,13 @@ def home(data=Depends(common_logic)):
 - Dependency injection in multiple endpoints
 
 **Conclusion:** Dependency Injection is an important FastAPI feature that helps developers organize and reuse application logic. It is particularly useful for common operations such as authentication, authorization, database connections, and request validation.
+
+---
+
+### Run This Module
+```bash
+cd 10-dependency_injection
+uvicorn main:app --reload
+```
+
+[← Previous (09)](../09-exception-handling_global-error-handle/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (11) →](../11-middleware/README.md)

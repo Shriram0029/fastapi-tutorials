@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 07** (`07-response_models`)
+
+---
+
 # FastAPI – Response Models
 
 ## 1. Overview
@@ -214,3 +219,13 @@ http://127.0.0.1:8000/docs
 - Swagger UI response documentation
 
 **Conclusion:** Response models provide control over the data returned by an API. They help ensure that clients receive only the required information in a properly structured format.
+
+---
+
+### Run This Module
+```bash
+cd 07-response_models
+uvicorn main:app --reload
+```
+
+[← Previous (06)](../06-path_query_body_mix/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (08) →](../08-status-codes_response/README.md)

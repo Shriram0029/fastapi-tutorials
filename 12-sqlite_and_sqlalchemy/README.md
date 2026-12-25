@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 12** (`12-sqlite_and_sqlalchemy`)
+
+---
+
 # Database Integration with FastAPI (SQLite)
 
 ## 1. What is SQLite?
@@ -429,3 +434,13 @@ No. The current GET endpoint only returns a JSON message. It does not execute a 
 - SQLite and SQLAlchemy are different technologies and can also be used together.
 
 **Note:** This implementation demonstrates the initial SQLite connection and table setup. It does not yet implement CRUD operations or SQLAlchemy integration.
+
+---
+
+### Run This Module
+```bash
+cd 12-sqlite_and_sqlalchemy
+uvicorn main:app --reload
+```
+
+[← Previous (11)](../11-middleware/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (13) →](../13-sqlalchemy/README.md)

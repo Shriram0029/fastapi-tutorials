@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 01** (`01-path_parameters`)
+
+---
+
 # FastAPI – Dynamic Routes and Path Parameters
 
 ## 1. Overview
@@ -129,3 +134,12 @@ Try changing `101` to another number, then try a string such as `abc` when the p
 - Invalid values produce a validation error.
 - FastAPI generates interactive API documentation automatically.
 
+---
+
+### Run This Module
+```bash
+cd 01-path_parameters
+uvicorn main:app --reload
+```
+
+Start of Curriculum &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (02) →](../02-query_parameters/README.md)

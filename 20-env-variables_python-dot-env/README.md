@@ -1,3 +1,8 @@
+<!-- MODULE_NAV_START -->
+[Home](../README.md) / **Module 20** (`20-env-variables_python-dot-env`)
+
+---
+
 # FastAPI CORS Configuration Using Environment Variables
 
 ## 1. Introduction
@@ -755,3 +760,13 @@ We learned how to:
 - Connect an HTML frontend to a FastAPI backend using JavaScript `fetch()`.
 
 This structure provides a foundation for managing configuration in larger FastAPI applications.
+
+---
+
+### Run This Module
+```bash
+cd 20-env-variables_python-dot-env
+uvicorn main:app --reload
+```
+
+[← Previous (19)](../19-cors_error_handling/README.md) &nbsp;|&nbsp; [Back to Home](../README.md) &nbsp;|&nbsp; [Next (21) →](../21-testing_pytest/README.md)
